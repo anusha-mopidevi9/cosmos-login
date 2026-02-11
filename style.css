@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+}
+
+
+.login-box {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+input {
+    display: block;
+    width: 250px;
+    padding: 10px;
+    margin: 10px auto;
+}
+
+button {
+    width: 270px;
+    padding: 10px;
+    background: #4da6ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
